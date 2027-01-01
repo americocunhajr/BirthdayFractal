@@ -9,7 +9,7 @@ import struct
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = "https://americocunhajr.github.io/BirthdayFractal/"
+SITE = "https://americocunha.org/BirthdayFractal/"
 SITEMAP = ROOT / "sitemap.xml"
 HTML_FILES = [ROOT / "index.html", *sorted((ROOT / "pages").glob("*.html"))]
 assert len(HTML_FILES) == 6, f"Expected homepage and 5 articles; found {len(HTML_FILES)}"
